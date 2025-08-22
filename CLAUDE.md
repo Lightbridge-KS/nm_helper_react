@@ -27,6 +27,10 @@ npm run tauri dev
 
 # Build for production
 npm run tauri build
+
+# Web deployment
+npm run build          # Build for web
+make deploy-firebase   # Deploy to Firebase
 ```
 
 ## Architecture
@@ -91,4 +95,14 @@ Both calculators tested and working correctly:
 
 ## Build Output
 
-Production builds generate native executables for macOS (.app) and Windows (.exe) with proper app icons and metadata.
+**Desktop**: Production builds generate native executables for macOS (.app) and Windows (.exe) with proper app icons and metadata.
+
+**Web**: Firebase hosting at `https://nm-helper-react.web.app` - fully responsive web version with identical functionality.
+
+## Web Deployment
+
+The app can be deployed as a web application without modifications:
+- Pure React code with no Tauri API dependencies
+- Firebase hosting configured with proper SPA routing
+- Makefile includes `make deploy-firebase` for easy deployment
+- Identical functionality between desktop and web versions
