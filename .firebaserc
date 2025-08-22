@@ -1,0 +1,16 @@
+{
+  "projects": {
+    "default": "nm-helper",
+    "dev": "nm-helper"
+  },
+  "targets": {
+    "nm-helper": {
+      "hosting": {
+        "app": [
+          "nm-helper-react"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
